@@ -11,8 +11,8 @@ window.CHAOS_MAP_CONFIG = {
      Ne mettre ICI que l'URL du projet et la clé publique (anon / publishable).
      La clé secrète (service_role / secret) ne doit JAMAIS apparaître dans ce site. */
   supabase: {
-    url: '',        // ex. 'https://abcdxyz.supabase.co'
-    anonKey: ''     // ex. 'eyJhbGciOi…' (clé publique anon)
+    url: 'https://srxlrsspzkysyopsemao.supabase.co',
+    anonKey: 'sb_publishable_Dxky7hqucPuNNj8TLXaoyw_G7MSTgp0'   // clé publique (publishable) : sans danger dans le site
   },
 
   /* Les identifiants (ex. « vander.shinozaki#0001 ») sont convertis en adresse
@@ -24,7 +24,7 @@ window.CHAOS_MAP_CONFIG = {
      maxNativeZoom (et tileSize si besoin). Les repères restent à la bonne place
      car ils sont enregistrés dans un repère de référence fixe (referenceSize). */
   tiles: {
-    urlTemplate: 'assets/map/satelite/{z}/{x}-{y}.webp',
+    urlTemplate: 'https://viruxe.github.io/gtav-map-tiles/satelite/{z}/{x}-{y}.webp',
     /* Alternative sans hébergement des tuiles (site de l'auteur de la source) :
        'https://viruxe.github.io/gtav-map-tiles/satelite/{z}/{x}-{y}.webp' */
     tileSize: 256,

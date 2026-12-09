@@ -1,4 +1,4 @@
-# Projet Chaos — Base de données
+# Base de données
 
 Site statique (HTML/JS), aucun build.
 
@@ -6,7 +6,7 @@ Site statique (HTML/JS), aucun build.
 - `index.html` : l'application (connexion, base, calendrier, documents, administration)
 - `assets/js/shell.js` : habillage rouge/noir (connexion, menu, accueil) · `assets/theme.css` · `assets/tailwind.css` (CSS compilé)
 - `carte.html` : la carte tactique seule (dans l'application, elle est intégrée directement : page **Carte** + aperçu de l'accueil)
-- `assets/map/` : `config.js` (réglages), `map.js`, `map.css`, tuiles chargées depuis https://viruxe.github.io/gtav-map-tiles (source VIRUXE/gtav-map-tiles, zooms 0 à 5)
+- `assets/map/` : `config.js` (réglages), `map.js`, `map.css`, `satelite/{z}/{x}-{y}.webp` (1365 tuiles, zooms 0 à 5, source VIRUXE/gtav-map-tiles)
 - `supabase/carte.sql` : tables, rôles et règles de sécurité de la carte
 - `vendor/` : Leaflet, Leaflet-Draw, markercluster, supabase-js, Lucide (en local)
 - `vercel.json` : cache long pour les tuiles
@@ -35,7 +35,8 @@ Alternative sans tuiles dans le dépôt : dans `config.js`, mettre `https://viru
 - Le reste de l'application (fiches, agenda, comptes) est encore enregistré dans le navigateur : étape suivante.
 
 ## Connexion de base
-Compte administrateur local : identifiant `admis 0604`. Aucun mot de passe n'est stocké dans le code : il est choisi à la toute première connexion (8 caractères minimum).
+Compte administrateur créé automatiquement : identifiant `admis 0604` (« admis#0604 » ou « admis-0604 » fonctionnent aussi).
+Mot de passe provisoire : voir le message de livraison — à changer dès la première connexion (Paramètre → Comptes).
 
 ## Régénérer le CSS (seulement si vous ajoutez de nouvelles classes Tailwind)
 `npx tailwindcss@3.4.17 -c tw.config.js -i tw.in.css -o assets/tailwind.css --minify`

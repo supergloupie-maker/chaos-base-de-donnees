@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Base de données — Le Chaos</title>
+<title>Base de données</title>
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="assets/logo.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -301,7 +301,7 @@ function renderList(){
     </div>
     ${items.length===0?`<div class="text-center py-16 text-gray-500 text-sm bg-[#101013] border border-[#2a2a2f] rounded-xl">
       <div class="text-4xl mb-3 opacity-30">${icon('inbox','w-12 h-12 mx-auto')}</div>
-      <div class="text-gray-400 font-semibold mb-1">Aucun${state.selectedCategory==='members'?'e':''} ${catLabel.toLowerCase()} enregistré${state.selectedCategory==='members'?'e':''}</div>
+      <div class="text-gray-400 font-semibold mb-1">${({all:'Aucun élément enregistré',groups:'Aucun groupe enregistré',members:'Aucune personne enregistrée',businesses:'Aucun business enregistré',companies:'Aucune entreprise enregistrée',vehicles:'Aucun véhicule enregistré',documents:'Aucun document enregistré',favorites:'Aucun favori pour le moment'})[state.selectedCategory]||'Aucun élément enregistré'}</div>
       <div class="text-xs text-gray-600 mb-3">La base de données est vide pour cette catégorie.</div>
       ${canEdit()?`<button onclick="openCreate('${createMap[state.selectedCategory]||'group'}')" class="mt-2 px-4 py-2 rounded-lg bg-[#e11d2e] hover:bg-[#b8101f] text-white text-sm font-bold inline-flex items-center gap-1.5">${icon('plus','w-4 h-4')} Créer le premier</button>`:''}
     </div>`:`<div class="space-y-2">${items.map(i=>{
